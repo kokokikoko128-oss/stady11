@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kokokikoko128-oss.github.io/frog-study-planner/sitemap.xml
+Sitemap: https://kokokikoko128-oss.github.io/stady11/sitemap.xml
 
